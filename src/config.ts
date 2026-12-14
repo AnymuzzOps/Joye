@@ -11,7 +11,7 @@ export const brand = {
     'Cambios y devoluciones': 'Plazos y condiciones comerciales pendientes de configuración.',
     'Política de privacidad': 'La bolsa y los favoritos se guardan en este navegador. La política comercial está pendiente de configuración.',
   },
-  signature: 'Diseñado y desarrollado por BCM IA.',
+  developer: { name: 'IA.BCM', instagram: 'https://www.instagram.com/ia.bcm' },
 }
 
 export const brandName = [brand.name, brand.descriptor].join(' ')

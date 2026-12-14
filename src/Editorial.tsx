@@ -107,7 +107,7 @@ export function Footer({ navigate, openPolicy }: { navigate: Navigation; openPol
           {whatsappUrl ? <a href={whatsappUrl}>WhatsApp</a> : <button onClick={() => openPolicy('WhatsApp', 'Número pendiente de configuración.')}>WhatsApp</button>}
         </nav>
       </div>
-      <div className="footer-bottom"><span>© {new Date().getFullYear()} {brandName}. Derechos reservados.</span><span>{brand.signature}</span></div>
+      <div className="footer-bottom"><span>© {new Date().getFullYear()} {brandName}. Derechos reservados.</span><span>Desarrollado por <a href={brand.developer.instagram}>{brand.developer.name}</a></span></div>
     </div>
   </footer>
 }
